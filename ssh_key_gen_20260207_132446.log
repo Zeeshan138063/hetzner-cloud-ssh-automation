@@ -1,0 +1,9 @@
+[2026-02-07 13:25:40] [INFO] SSH keys will be stored in: /Users/muhammadzeeshan/ssh-keys
+[2026-02-07 13:25:52] [INFO] Generating ED25519 SSH key pair...
+[2026-02-07 13:25:52] [INFO] Generating cloud-config at: /Users/muhammadzeeshan/Desktop/hetzner-cloud-ssh-automation/cloud-config.yaml
+[2026-02-07 13:25:52] [INFO] Public key copied to clipboard (macOS)
+[2026-02-07 13:25:52] [INFO] SSH key pair created successfully!
+[2026-02-07 13:25:52] [INFO] Public key location: /Users/muhammadzeeshan/ssh-keys/teammate.pub
+[2026-02-07 13:25:52] [INFO] Private key location: /Users/muhammadzeeshan/ssh-keys/teammate
+[2026-02-07 13:25:52] [INFO] Cloud config generated: /Users/muhammadzeeshan/Desktop/hetzner-cloud-ssh-automation/cloud-config.yaml
+[2026-02-07 13:25:52] [INFO] Aliases created: startcx33, connectwithcx33
